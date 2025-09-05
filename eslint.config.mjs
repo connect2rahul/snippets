@@ -19,6 +19,14 @@ const eslintConfig = [
       "build/**",
       "next-env.d.ts",
     ],
+    overrides: [
+      {
+        files: ["src/generated/prisma/**"],
+        rules: {
+          "@typescript-eslint/no-require-imports": "off",
+        },
+      },
+    ],
   },
 ];
 
